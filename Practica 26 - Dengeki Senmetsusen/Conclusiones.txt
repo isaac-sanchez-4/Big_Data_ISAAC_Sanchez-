@@ -1,0 +1,3 @@
+Conclusiones
+
+La subida del precio del plan Estándar sí generó mayores ingresos: el MRR aumentó de manera inmediata en torno al 11 % y, aunque las bajas repuntaron del 4,3 % habitual hasta situarse alrededor del 6 % entre marzo y abril, la base de clientes activos no llegó a reducirse. Por otro lado, con la lista de clientes en riesgo alto podemos saber que unos 840 clientes tienen una alta probabilidad de irse, por lo que sería recomendable activar acciones para retenerlos. Las soluciones para ello podrían ser el envío de avisos a los clientes que acumulan pagos fallidos en los últimos 90 días, el envío de recomendaciones personalizadas a quienes presenten una caída de consumo y, por último, ofertas de retención facilitando el paso al plan Básico con anuncios
